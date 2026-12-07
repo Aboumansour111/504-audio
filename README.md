@@ -1,2 +1,10 @@
 # 504-audio
-US &amp; UK pronunciations (neural TTS) for the Vazhgam 504-words app
+
+تلفظ آمریکایی (US) و بریتانیایی (UK) هر ۵۰۴ واژه‌ی اپ «واژگام».
+
+- مسیر فایل‌ها: `audio/us/<word>.mp3` و `audio/uk/<word>.mp3`
+- آدرس CDN: `https://cdn.jsdelivr.net/gh/Aboumansour111/504-audio@main/audio/us/abandon.mp3`
+- صداها با موتور تبدیل متن به گفتار عصبی (Microsoft Edge Neural TTS، صداهای en-US-AriaNeural و en-GB-SoniaNeural) تولید شده‌اند و از هیچ دیکشنری یا ضبط شخص ثالثی کپی نشده‌اند.
+- فرمت: MP3، ۲۴ کیلوهرتز، مونو، ۴۸kbps. سرعت گفتار ۱۰٪ آهسته‌تر از عادی برای وضوح بیشتر.
+
+برای جایگزینی صدای یک واژه کافی است فایل هم‌نام را در همین مسیر جایگزین کنید؛ کش jsDelivr ممکن است تا ۱۲ ساعت طول بکشد تا تازه شود.
